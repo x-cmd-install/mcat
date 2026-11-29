@@ -47,12 +47,12 @@ x install mcat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 6 | 0 | 3 | 0 | 14 |
-| last60d | 2026-09-29 | 4 | 9 | 0 | 6 | 0 | 25 |
-| 90d | 2026-08-30 | 4 | 9 | 0 | 9 | 1 | 31 |
-| last180d | 2026-06-01 | 8 | 12 | 0 | 17 | 2 | 72 |
-| 360d | 2025-12-03 | 19 | 19 | 0 | 42 | 5 | 270 |
-| last720d | 2024-12-08 | 37 | 31 | 0 | 69 | 7 | 638 |
+| 30d | 2026-10-30 | 2 | 4 | 0 | 3 | 0 | 9 |
+| last60d | 2026-09-30 | 4 | 9 | 0 | 6 | 0 | 24 |
+| 90d | 2026-08-31 | 4 | 9 | 0 | 9 | 1 | 26 |
+| last180d | 2026-06-02 | 8 | 12 | 0 | 17 | 2 | 66 |
+| 360d | 2025-12-04 | 19 | 19 | 0 | 42 | 5 | 270 |
+| last720d | 2024-12-09 | 37 | 31 | 0 | 69 | 7 | 638 |
 
 ## Release 资产
 
@@ -91,6 +91,15 @@ x install mcat
 | [mcat_0.6.9_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_arm64.deb) | 8.9 MiB | `runtime/deb/arm64` |
 | [mcat_0.6.9_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_arm64.deb.sha256) | 87 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mcat) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.6.9` | ✅ latest |
+| Nix unstable | `0.6.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mcat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +109,4 @@ mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:43:35Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:18:32Z._
