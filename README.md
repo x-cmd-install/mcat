@@ -14,15 +14,15 @@ x install mcat
 
 ## Code insight
 
-Total: **13,123** lines of code across **51** files in the top 5 languages.
+Total: **13,700** lines of code across **57** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,693 | 250 | 1,546 | 33 |
-| Toml | 291 | 0 | 27 | 4 |
+| Rust | 13,260 | 273 | 1,624 | 39 |
+| Toml | 301 | 0 | 27 | 4 |
 | Css | 126 | 3 | 23 | 1 |
 | Svg | 13 | 0 | 0 | 7 |
-| Markdown | 0 | 469 | 181 | 6 |
+| Markdown | 0 | 480 | 181 | 6 |
 
 ## Source
 
@@ -41,18 +41,18 @@ Total: **13,123** lines of code across **51** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 34 · **Open PRs**: 0 · **Closed issues**: 69 · **Open issues**: 8 · **Commits**: 649
+- **Releases**: 37 · **Merged PRs**: 35 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 8 · **Commits**: 652
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 7 | 0 | 2 | 1 | 20 |
-| last60d | 2026-10-06 | 4 | 12 | 0 | 6 | 1 | 35 |
-| 90d | 2026-09-06 | 4 | 12 | 0 | 9 | 2 | 37 |
-| last180d | 2026-06-08 | 7 | 15 | 0 | 16 | 3 | 77 |
-| 360d | 2025-12-10 | 19 | 22 | 0 | 42 | 6 | 281 |
-| last720d | 2024-12-15 | 37 | 34 | 0 | 69 | 8 | 649 |
+| 30d | 2026-11-06 | 1 | 8 | 1 | 2 | 1 | 23 |
+| last60d | 2026-10-07 | 4 | 13 | 1 | 6 | 1 | 38 |
+| 90d | 2026-09-07 | 4 | 13 | 1 | 9 | 2 | 40 |
+| last180d | 2026-06-09 | 7 | 16 | 1 | 16 | 3 | 80 |
+| 360d | 2025-12-11 | 19 | 23 | 1 | 42 | 6 | 284 |
+| last720d | 2024-12-16 | 37 | 35 | 1 | 69 | 8 | 652 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:36:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:21:44Z._
