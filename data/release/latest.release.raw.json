@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 942,
       "digest": "sha256:3bae156b8f8abe8cf854175dc6ebf548d74c092238bbadb287dd174ec3a00c64",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-11-20T14:46:01Z",
       "updated_at": "2026-11-20T14:46:01Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/install.sh"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10837218,
       "digest": "sha256:a8b01e9037daca5b013c4a12b557e15db62089308818983c8f5ac0997f25980e",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-20T14:46:02Z",
       "updated_at": "2026-11-20T14:46:03Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl-0.6.9-1.x86_64.rpm"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8895664,
       "digest": "sha256:b71f0f8a11b82980e0726d5d53a56812ba57978528eaa1185fd47930d9fd938d",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-11-20T14:46:03Z",
       "updated_at": "2026-11-20T14:46:04Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-apple-darwin.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9347840,
       "digest": "sha256:089775ed29e5b6a17be3c977e6d52a601eaba6bdb6d24912fbf05a3253cd7619",
-      "download_count": 31,
+      "download_count": 33,
       "created_at": "2026-11-20T14:46:03Z",
       "updated_at": "2026-11-20T14:46:04Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:7861d1d132a5a61dc453d3fab53828d5b29e2048e5d42f0e3ed8cc61b738b0d0",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-20T14:46:04Z",
       "updated_at": "2026-11-20T14:46:04Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 10105880,
       "digest": "sha256:c5b85857a887885996f85f7b3f98b31eec65f32bb836501c7ec20b873a2ee794",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-20T14:46:04Z",
       "updated_at": "2026-11-20T14:46:05Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-apple-darwin.tar.xz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 13081132,
       "digest": "sha256:9cac5cb871d1940f98dbc93c8d6ee7c2519bb230e7f416f961d8fba7b40db412",
-      "download_count": 238,
+      "download_count": 250,
       "created_at": "2026-11-20T14:46:04Z",
       "updated_at": "2026-11-20T14:46:05Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-pc-windows-msvc.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 10509964,
       "digest": "sha256:cbad4ed30bc078f23139b430bd075eadd614cbd2715e14daea812e286d2db600",
-      "download_count": 342,
+      "download_count": 346,
       "created_at": "2026-11-20T14:46:05Z",
       "updated_at": "2026-11-20T14:46:05Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-gnu.tar.xz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 10105232,
       "digest": "sha256:da3e8d86fea7f8b44b654cf3d08bdd2809a1d70378018d611017dcb15aeaa49c",
-      "download_count": 201,
+      "download_count": 231,
       "created_at": "2026-11-20T14:46:05Z",
       "updated_at": "2026-11-20T14:46:06Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-musl.tar.xz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 10573904,
       "digest": "sha256:b0bac5292a25e527e48bc3d6f9a9838b95a28331418ab1b2abc1ccd5e4094f24",
-      "download_count": 38,
+      "download_count": 41,
       "created_at": "2026-11-20T14:46:05Z",
       "updated_at": "2026-11-20T14:46:06Z",
       "browser_download_url": "https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_amd64.deb"
