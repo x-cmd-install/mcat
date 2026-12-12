@@ -14,15 +14,15 @@ x install mcat
 
 ## Code insight
 
-Total: **13,700** lines of code across **57** files in the top 5 languages.
+Total: **13,887** lines of code across **57** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,260 | 273 | 1,624 | 39 |
-| Toml | 301 | 0 | 27 | 4 |
+| Rust | 13,450 | 277 | 1,632 | 39 |
+| Toml | 298 | 0 | 27 | 4 |
 | Css | 126 | 3 | 23 | 1 |
 | Svg | 13 | 0 | 0 | 7 |
-| Markdown | 0 | 480 | 181 | 6 |
+| Markdown | 0 | 483 | 181 | 6 |
 
 ## Source
 
@@ -31,65 +31,65 @@ Total: **13,700** lines of code across **57** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.9` (2026-11-20)
-- **Last commit**: 2026-12-05
+- **Latest**: `v0.7.0` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,494 · **Forks**: 69 · **Open issues**: 76 · **Contributors**: 15
+- **Stars**: 1,495 · **Forks**: 69 · **Open issues**: 76 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 35 · **Open PRs**: 4 · **Closed issues**: 68 · **Open issues**: 8 · **Commits**: 652
+- **Releases**: 38 · **Merged PRs**: 37 · **Open PRs**: 0 · **Closed issues**: 70 · **Open issues**: 6 · **Commits**: 660
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 8 | 4 | 1 | 1 | 23 |
-| last60d | 2026-10-12 | 4 | 13 | 4 | 5 | 1 | 38 |
-| 90d | 2026-09-12 | 4 | 13 | 4 | 7 | 1 | 40 |
-| last180d | 2026-06-14 | 7 | 16 | 4 | 15 | 3 | 80 |
-| 360d | 2025-12-16 | 19 | 23 | 4 | 41 | 6 | 284 |
-| last720d | 2024-12-21 | 37 | 35 | 4 | 68 | 8 | 652 |
+| 30d | 2026-11-12 | 2 | 10 | 0 | 2 | 0 | 31 |
+| last60d | 2026-10-13 | 5 | 15 | 0 | 6 | 0 | 46 |
+| 90d | 2026-09-13 | 5 | 15 | 0 | 8 | 0 | 48 |
+| last180d | 2026-06-15 | 8 | 18 | 0 | 17 | 1 | 88 |
+| 360d | 2025-12-17 | 20 | 25 | 0 | 43 | 4 | 292 |
+| last720d | 2024-12-22 | 38 | 37 | 0 | 70 | 6 | 660 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install.ps1](https://github.com/Skardyy/mcat/releases/download/v0.6.9/install.ps1) | 721 B | `other` |
-| [install.sh](https://github.com/Skardyy/mcat/releases/download/v0.6.9/install.sh) | 942 B | `other` |
-| [mcat-0.6.9-1.aarch64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-0.6.9-1.aarch64.rpm) | 10.1 MiB | `runtime/rpm/aarch64` |
-| [mcat-0.6.9-1.aarch64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-0.6.9-1.aarch64.rpm.sha256) | 91 B | `other` |
-| [mcat-0.6.9-1.x86_64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-0.6.9-1.x86_64.rpm) | 10.8 MiB | `runtime/rpm/x86_64` |
-| [mcat-0.6.9-1.x86_64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-0.6.9-1.x86_64.rpm.sha256) | 90 B | `other` |
-| [mcat-musl-0.6.9-1.aarch64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl-0.6.9-1.aarch64.rpm) | 9.4 MiB | `runtime/rpm/aarch64` |
-| [mcat-musl-0.6.9-1.aarch64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl-0.6.9-1.aarch64.rpm.sha256) | 96 B | `other` |
-| [mcat-musl-0.6.9-1.x86_64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl-0.6.9-1.x86_64.rpm) | 10.3 MiB | `runtime/rpm/x86_64` |
-| [mcat-musl-0.6.9-1.x86_64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl-0.6.9-1.x86_64.rpm.sha256) | 95 B | `other` |
-| [mcat-musl_0.6.9_amd64.deb](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl_0.6.9_amd64.deb) | 9.7 MiB | `runtime/deb/amd64` |
-| [mcat-musl_0.6.9_amd64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl_0.6.9_amd64.deb.sha256) | 92 B | `other` |
-| [mcat-musl_0.6.9_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl_0.6.9_arm64.deb) | 8.4 MiB | `runtime/deb/arm64` |
-| [mcat-musl_0.6.9_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-musl_0.6.9_arm64.deb.sha256) | 92 B | `other` |
-| [mcat-v0.6.9-aarch64-apple-darwin.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-apple-darwin.tar.xz) | 8.5 MiB | `native/darwin/arm64` |
-| [mcat-v0.6.9-aarch64-apple-darwin.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/arm64` |
-| [mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz) | 8.9 MiB | `native/linux/arm64/glibc` |
-| [mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-gnu.tar.xz.sha256) | 111 B | `native/linux/arm64/glibc` |
-| [mcat-v0.6.9-aarch64-unknown-linux-musl.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-musl.tar.xz) | 8.4 MiB | `native/linux/arm64/musl` |
-| [mcat-v0.6.9-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-aarch64-unknown-linux-musl.tar.xz.sha256) | 112 B | `native/linux/arm64/musl` |
-| [mcat-v0.6.9-x86_64-apple-darwin.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-apple-darwin.tar.xz) | 9.6 MiB | `native/darwin/x64` |
-| [mcat-v0.6.9-x86_64-apple-darwin.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/x64` |
-| [mcat-v0.6.9-x86_64-pc-windows-msvc.zip](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-pc-windows-msvc.zip) | 12.5 MiB | `native/win/x64` |
-| [mcat-v0.6.9-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-pc-windows-msvc.zip.sha256) | 105 B | `native/win/x64` |
-| [mcat-v0.6.9-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-gnu.tar.xz) | 10.0 MiB | `native/linux/x64/glibc` |
-| [mcat-v0.6.9-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
-| [mcat-v0.6.9-x86_64-unknown-linux-musl.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-musl.tar.xz) | 9.6 MiB | `native/linux/x64/musl` |
-| [mcat-v0.6.9-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat-v0.6.9-x86_64-unknown-linux-musl.tar.xz.sha256) | 111 B | `native/linux/x64/musl` |
-| [mcat_0.6.9_amd64.deb](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_amd64.deb) | 10.1 MiB | `runtime/deb/amd64` |
-| [mcat_0.6.9_amd64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_amd64.deb.sha256) | 87 B | `other` |
-| [mcat_0.6.9_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_arm64.deb) | 8.9 MiB | `runtime/deb/arm64` |
-| [mcat_0.6.9_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.6.9/mcat_0.6.9_arm64.deb.sha256) | 87 B | `other` |
+| [install.ps1](https://github.com/Skardyy/mcat/releases/download/v0.7.0/install.ps1) | 721 B | `other` |
+| [install.sh](https://github.com/Skardyy/mcat/releases/download/v0.7.0/install.sh) | 942 B | `other` |
+| [mcat-0.7.0-1.aarch64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-0.7.0-1.aarch64.rpm) | 11.0 MiB | `runtime/rpm/aarch64` |
+| [mcat-0.7.0-1.aarch64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-0.7.0-1.aarch64.rpm.sha256) | 91 B | `other` |
+| [mcat-0.7.0-1.x86_64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-0.7.0-1.x86_64.rpm) | 11.7 MiB | `runtime/rpm/x86_64` |
+| [mcat-0.7.0-1.x86_64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-0.7.0-1.x86_64.rpm.sha256) | 90 B | `other` |
+| [mcat-musl-0.7.0-1.aarch64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl-0.7.0-1.aarch64.rpm) | 10.3 MiB | `runtime/rpm/aarch64` |
+| [mcat-musl-0.7.0-1.aarch64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl-0.7.0-1.aarch64.rpm.sha256) | 96 B | `other` |
+| [mcat-musl-0.7.0-1.x86_64.rpm](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl-0.7.0-1.x86_64.rpm) | 11.2 MiB | `runtime/rpm/x86_64` |
+| [mcat-musl-0.7.0-1.x86_64.rpm.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl-0.7.0-1.x86_64.rpm.sha256) | 95 B | `other` |
+| [mcat-musl_0.7.0_amd64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl_0.7.0_amd64.deb) | 10.5 MiB | `runtime/deb/amd64` |
+| [mcat-musl_0.7.0_amd64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl_0.7.0_amd64.deb.sha256) | 92 B | `other` |
+| [mcat-musl_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl_0.7.0_arm64.deb) | 9.1 MiB | `runtime/deb/arm64` |
+| [mcat-musl_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-musl_0.7.0_arm64.deb.sha256) | 92 B | `other` |
+| [mcat-v0.7.0-aarch64-apple-darwin.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-apple-darwin.tar.xz) | 9.2 MiB | `native/darwin/arm64` |
+| [mcat-v0.7.0-aarch64-apple-darwin.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/arm64` |
+| [mcat-v0.7.0-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-unknown-linux-gnu.tar.xz) | 9.7 MiB | `native/linux/arm64/glibc` |
+| [mcat-v0.7.0-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-unknown-linux-gnu.tar.xz.sha256) | 111 B | `native/linux/arm64/glibc` |
+| [mcat-v0.7.0-aarch64-unknown-linux-musl.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-unknown-linux-musl.tar.xz) | 9.1 MiB | `native/linux/arm64/musl` |
+| [mcat-v0.7.0-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-aarch64-unknown-linux-musl.tar.xz.sha256) | 112 B | `native/linux/arm64/musl` |
+| [mcat-v0.7.0-x86_64-apple-darwin.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-apple-darwin.tar.xz) | 10.5 MiB | `native/darwin/x64` |
+| [mcat-v0.7.0-x86_64-apple-darwin.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/x64` |
+| [mcat-v0.7.0-x86_64-pc-windows-msvc.zip](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-pc-windows-msvc.zip) | 13.7 MiB | `native/win/x64` |
+| [mcat-v0.7.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-pc-windows-msvc.zip.sha256) | 105 B | `native/win/x64` |
+| [mcat-v0.7.0-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-unknown-linux-gnu.tar.xz) | 10.9 MiB | `native/linux/x64/glibc` |
+| [mcat-v0.7.0-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
+| [mcat-v0.7.0-x86_64-unknown-linux-musl.tar.xz](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-unknown-linux-musl.tar.xz) | 10.5 MiB | `native/linux/x64/musl` |
+| [mcat-v0.7.0-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-unknown-linux-musl.tar.xz.sha256) | 111 B | `native/linux/x64/musl` |
+| [mcat_0.7.0_amd64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_amd64.deb) | 11.0 MiB | `runtime/deb/amd64` |
+| [mcat_0.7.0_amd64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_amd64.deb.sha256) | 87 B | `other` |
+| [mcat_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
+| [mcat_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb.sha256) | 87 B | `other` |
 
 ## Improve this data
 
@@ -100,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:42Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:49:20Z._
