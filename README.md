@@ -37,7 +37,7 @@ Total: **13,887** lines of code across **57** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,511 · **Forks**: 70 · **Open issues**: 76 · **Contributors**: 15
+- **Stars**: 1,510 · **Forks**: 70 · **Open issues**: 76 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **13,887** lines of code across **57** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 9 | 1 | 1 | 0 | 30 |
-| last60d | 2026-10-17 | 5 | 13 | 1 | 6 | 0 | 46 |
-| 90d | 2026-09-17 | 5 | 15 | 1 | 8 | 0 | 47 |
-| last180d | 2026-06-19 | 8 | 18 | 1 | 17 | 1 | 87 |
-| 360d | 2025-12-21 | 20 | 25 | 1 | 42 | 4 | 292 |
-| last720d | 2024-12-26 | 38 | 37 | 1 | 70 | 6 | 660 |
+| 30d | 2026-11-17 | 2 | 9 | 1 | 1 | 0 | 30 |
+| last60d | 2026-10-18 | 5 | 13 | 1 | 6 | 0 | 46 |
+| 90d | 2026-09-18 | 5 | 15 | 1 | 8 | 0 | 47 |
+| last180d | 2026-06-20 | 8 | 18 | 1 | 17 | 1 | 87 |
+| 360d | 2025-12-22 | 20 | 25 | 1 | 42 | 4 | 292 |
+| last720d | 2024-12-27 | 38 | 37 | 1 | 70 | 6 | 660 |
 
 ## Release assets
 
@@ -91,15 +91,6 @@ Total: **13,887** lines of code across **57** files in the top 5 languages.
 | [mcat_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
 | [mcat_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb.sha256) | 87 B | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/mcat). **3** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.7.0` | ✅ latest |
-| Nix unstable | `0.6.8` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mcat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:35:29Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:13:50Z._
