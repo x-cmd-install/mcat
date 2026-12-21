@@ -1,14 +1,3 @@
-- repo: nix_stable_26_11
-  srcname: mcat-unwrapped
-  visiblename: mcat-unwrapped
-  version: 0.6.8
-  origversion: null
-  status: outdated
-  summary: cat command for documents / images / videos and more
-  maintainers:
-    - louis-thevenet@github
-  licenses:
-    - MIT
 - repo: aur
   srcname: mcat-bin
   binname: mcat-bin
@@ -25,9 +14,9 @@
   srcname: mcat
   binname: mcat
   visiblename: mcat
-  version: 0.6.9
+  version: 0.7.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal image, video, and Markdown viewer.
 - repo: homebrew
   srcname: mcat
@@ -35,6 +24,13 @@
   version: 0.7.0
   origversion: null
   status: newest
+  summary: Terminal image, video, directory, and Markdown viewer
+- repo: homebrew
+  srcname: mcat
+  visiblename: mcat
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Terminal image, video, directory, and Markdown viewer
 - repo: nix_stable_25_11
   srcname: mcat-unwrapped
@@ -58,13 +54,17 @@
     - louis-thevenet@github
   licenses:
     - MIT
-- repo: homebrew
-  srcname: mcat
-  visiblename: mcat
-  version: HEAD
+- repo: nix_stable_26_11
+  srcname: mcat-unwrapped
+  visiblename: mcat-unwrapped
+  version: 0.6.8
   origversion: null
-  status: rolling
-  summary: Terminal image, video, directory, and Markdown viewer
+  status: outdated
+  summary: cat command for documents / images / videos and more
+  maintainers:
+    - louis-thevenet@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: mcat-unwrapped
   visiblename: mcat-unwrapped
