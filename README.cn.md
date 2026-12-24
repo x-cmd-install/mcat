@@ -37,22 +37,22 @@ x install mcat
 
 ## 流行度
 
-- **Star**: 1,518 · **Fork**: 70 · **开放 issue**: 76 · **贡献者**: 15
+- **Star**: 1,519 · **Fork**: 71 · **开放 issue**: 77 · **贡献者**: 15
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 37 · **开放 PR**: 1 · **已关闭 issue**: 70 · **开放 issue**: 6 · **提交数**: 660
+- **发布数**: 38 · **已合并 PR**: 37 · **开放 PR**: 2 · **已关闭 issue**: 70 · **开放 issue**: 7 · **提交数**: 660
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 6 | 1 | 1 | 0 | 22 |
-| last60d | 2026-10-24 | 4 | 12 | 1 | 5 | 0 | 36 |
-| 90d | 2026-09-24 | 5 | 15 | 1 | 7 | 0 | 47 |
-| last180d | 2026-06-26 | 8 | 18 | 1 | 17 | 1 | 87 |
-| 360d | 2025-12-28 | 20 | 25 | 1 | 41 | 4 | 292 |
-| last720d | 2025-01-02 | 38 | 37 | 1 | 70 | 6 | 660 |
+| 30d | 2026-11-24 | 1 | 6 | 2 | 1 | 1 | 22 |
+| last60d | 2026-10-25 | 3 | 12 | 2 | 4 | 1 | 36 |
+| 90d | 2026-09-25 | 5 | 15 | 2 | 7 | 1 | 47 |
+| last180d | 2026-06-27 | 8 | 18 | 2 | 17 | 2 | 87 |
+| 360d | 2025-12-29 | 20 | 25 | 2 | 40 | 5 | 292 |
+| last720d | 2025-01-03 | 38 | 37 | 2 | 70 | 7 | 660 |
 
 ## Release 资产
 
@@ -91,15 +91,6 @@ x install mcat
 | [mcat_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
 | [mcat_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb.sha256) | 87 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mcat) 上共有 **9** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.7.0` | ✅ latest |
-| Nix unstable | `0.6.8` | ⚠️ outdated |
-
 ## 改进这些数据
 
 mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mcat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +100,4 @@ mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:02:06Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T05:58:59Z._
