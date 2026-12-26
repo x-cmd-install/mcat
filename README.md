@@ -14,15 +14,15 @@ x install mcat
 
 ## Code insight
 
-Total: **13,887** lines of code across **57** files in the top 5 languages.
+Total: **14,662** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,450 | 277 | 1,632 | 39 |
-| Toml | 298 | 0 | 27 | 4 |
+| Rust | 14,227 | 311 | 1,705 | 42 |
+| Toml | 296 | 0 | 27 | 4 |
 | Css | 126 | 3 | 23 | 1 |
 | Svg | 13 | 0 | 0 | 7 |
-| Markdown | 0 | 483 | 181 | 6 |
+| Markdown | 0 | 491 | 183 | 6 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **13,887** lines of code across **57** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-26
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,520 · **Forks**: 71 · **Open issues**: 77 · **Contributors**: 15
+- **Stars**: 1,522 · **Forks**: 73 · **Open issues**: 77 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 37 · **Open PRs**: 2 · **Closed issues**: 70 · **Open issues**: 7 · **Commits**: 660
+- **Releases**: 38 · **Merged PRs**: 40 · **Open PRs**: 4 · **Closed issues**: 71 · **Open issues**: 6 · **Commits**: 676
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 6 | 2 | 1 | 1 | 22 |
-| last60d | 2026-10-26 | 3 | 12 | 2 | 4 | 1 | 36 |
-| 90d | 2026-09-26 | 5 | 15 | 2 | 7 | 1 | 47 |
-| last180d | 2026-06-28 | 8 | 18 | 2 | 17 | 2 | 87 |
-| 360d | 2025-12-30 | 20 | 25 | 2 | 40 | 5 | 292 |
-| last720d | 2025-01-04 | 38 | 37 | 2 | 70 | 7 | 660 |
+| 30d | 2026-11-26 | 1 | 9 | 4 | 1 | 1 | 38 |
+| last60d | 2026-10-27 | 3 | 15 | 4 | 4 | 1 | 52 |
+| 90d | 2026-09-27 | 5 | 18 | 4 | 7 | 1 | 63 |
+| last180d | 2026-06-29 | 8 | 21 | 4 | 17 | 2 | 103 |
+| 360d | 2025-12-31 | 20 | 28 | 4 | 40 | 5 | 308 |
+| last720d | 2025-01-05 | 38 | 40 | 4 | 71 | 6 | 676 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:48:21Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:41Z._
