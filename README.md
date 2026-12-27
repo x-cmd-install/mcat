@@ -14,15 +14,15 @@ x install mcat
 
 ## Code insight
 
-Total: **14,662** lines of code across **60** files in the top 5 languages.
+Total: **15,179** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,227 | 311 | 1,705 | 42 |
-| Toml | 296 | 0 | 27 | 4 |
+| Rust | 14,742 | 345 | 1,766 | 44 |
+| Toml | 298 | 0 | 27 | 4 |
 | Css | 126 | 3 | 23 | 1 |
 | Svg | 13 | 0 | 0 | 7 |
-| Markdown | 0 | 491 | 183 | 6 |
+| Markdown | 0 | 500 | 183 | 6 |
 
 ## Source
 
@@ -37,22 +37,22 @@ Total: **14,662** lines of code across **60** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,522 · **Forks**: 73 · **Open issues**: 77 · **Contributors**: 18
+- **Stars**: 1,522 · **Forks**: 75 · **Open issues**: 77 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 40 · **Open PRs**: 4 · **Closed issues**: 71 · **Open issues**: 6 · **Commits**: 676
+- **Releases**: 38 · **Merged PRs**: 41 · **Open PRs**: 5 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 695
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 9 | 4 | 1 | 1 | 38 |
-| last60d | 2026-10-27 | 3 | 15 | 4 | 4 | 1 | 52 |
-| 90d | 2026-09-27 | 5 | 18 | 4 | 7 | 1 | 63 |
-| last180d | 2026-06-29 | 8 | 21 | 4 | 17 | 2 | 103 |
-| 360d | 2025-12-31 | 20 | 28 | 4 | 40 | 5 | 308 |
-| last720d | 2025-01-05 | 38 | 40 | 4 | 71 | 6 | 676 |
+| 30d | 2026-11-27 | 1 | 10 | 5 | 2 | 0 | 57 |
+| last60d | 2026-10-28 | 3 | 16 | 5 | 5 | 0 | 66 |
+| 90d | 2026-09-28 | 5 | 19 | 5 | 8 | 0 | 81 |
+| last180d | 2026-06-30 | 8 | 22 | 5 | 19 | 0 | 121 |
+| 360d | 2026-01-01 | 20 | 29 | 5 | 42 | 3 | 325 |
+| last720d | 2025-01-06 | 38 | 41 | 5 | 73 | 4 | 695 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:41Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:04Z._
