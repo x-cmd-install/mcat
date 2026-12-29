@@ -37,7 +37,7 @@ x install mcat
 
 ## 流行度
 
-- **Star**: 1,523 · **Fork**: 75 · **开放 issue**: 77 · **贡献者**: 19
+- **Star**: 1,522 · **Fork**: 75 · **开放 issue**: 77 · **贡献者**: 19
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install mcat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 10 | 5 | 2 | 0 | 60 |
-| last60d | 2026-10-29 | 3 | 16 | 5 | 5 | 0 | 69 |
-| 90d | 2026-09-29 | 5 | 19 | 5 | 8 | 0 | 84 |
-| last180d | 2026-07-01 | 8 | 22 | 5 | 19 | 0 | 124 |
-| 360d | 2026-01-02 | 20 | 29 | 5 | 42 | 3 | 328 |
-| last720d | 2025-01-07 | 38 | 41 | 5 | 73 | 4 | 698 |
+| 30d | 2026-11-29 | 1 | 10 | 5 | 2 | 0 | 60 |
+| last60d | 2026-10-30 | 3 | 14 | 5 | 5 | 0 | 69 |
+| 90d | 2026-09-30 | 5 | 19 | 5 | 8 | 0 | 84 |
+| last180d | 2026-07-02 | 8 | 22 | 5 | 19 | 0 | 124 |
+| 360d | 2026-01-03 | 20 | 29 | 5 | 42 | 3 | 328 |
+| last720d | 2025-01-08 | 38 | 41 | 5 | 73 | 4 | 698 |
 
 ## Release 资产
 
@@ -91,15 +91,6 @@ x install mcat
 | [mcat_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
 | [mcat_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb.sha256) | 87 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mcat) 上共有 **10** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.7.0` | ✅ latest |
-| Nix unstable | `0.6.8` | ⚠️ outdated |
-
 ## 改进这些数据
 
 mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mcat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +100,4 @@ mcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:04:41Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:16:22Z._
