@@ -37,22 +37,22 @@ Total: **15,225** lines of code across **62** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,522 · **Forks**: 75 · **Open issues**: 77 · **Contributors**: 19
+- **Stars**: 1,522 · **Forks**: 76 · **Open issues**: 77 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 41 · **Open PRs**: 5 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 698
+- **Releases**: 38 · **Merged PRs**: 41 · **Open PRs**: 6 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 698
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 10 | 5 | 2 | 0 | 60 |
-| last60d | 2026-10-30 | 3 | 14 | 5 | 5 | 0 | 69 |
-| 90d | 2026-09-30 | 5 | 19 | 5 | 8 | 0 | 84 |
-| last180d | 2026-07-02 | 8 | 22 | 5 | 19 | 0 | 124 |
-| 360d | 2026-01-03 | 20 | 29 | 5 | 42 | 3 | 328 |
-| last720d | 2025-01-08 | 38 | 41 | 5 | 73 | 4 | 698 |
+| 30d | 2026-11-30 | 1 | 10 | 6 | 2 | 0 | 60 |
+| last60d | 2026-10-31 | 2 | 14 | 6 | 5 | 0 | 69 |
+| 90d | 2026-10-01 | 5 | 19 | 6 | 8 | 0 | 84 |
+| last180d | 2026-07-03 | 8 | 22 | 6 | 19 | 0 | 124 |
+| 360d | 2026-01-04 | 20 | 29 | 6 | 42 | 3 | 328 |
+| last720d | 2025-01-09 | 38 | 41 | 6 | 73 | 4 | 698 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:16:21Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:04:37Z._
