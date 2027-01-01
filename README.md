@@ -14,15 +14,15 @@ x install mcat
 
 ## Code insight
 
-Total: **15,225** lines of code across **62** files in the top 5 languages.
+Total: **15,333** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,788 | 350 | 1,766 | 44 |
-| Toml | 298 | 0 | 27 | 4 |
+| Rust | 14,890 | 352 | 1,770 | 44 |
+| Toml | 304 | 0 | 27 | 4 |
 | Css | 126 | 3 | 23 | 1 |
 | Svg | 13 | 0 | 0 | 7 |
-| Markdown | 0 | 501 | 183 | 6 |
+| Markdown | 0 | 502 | 183 | 6 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **15,225** lines of code across **62** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-12)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-31
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,524 · **Forks**: 76 · **Open issues**: 77 · **Contributors**: 19
+- **Stars**: 1,525 · **Forks**: 76 · **Open issues**: 77 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 41 · **Open PRs**: 6 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 698
+- **Releases**: 38 · **Merged PRs**: 41 · **Open PRs**: 6 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 700
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 10 | 6 | 2 | 0 | 60 |
-| last60d | 2026-11-01 | 2 | 14 | 6 | 5 | 0 | 69 |
-| 90d | 2026-10-02 | 5 | 19 | 6 | 8 | 0 | 84 |
-| last180d | 2026-07-04 | 8 | 22 | 6 | 19 | 0 | 124 |
-| 360d | 2026-01-05 | 20 | 29 | 6 | 42 | 3 | 328 |
-| last720d | 2025-01-10 | 38 | 41 | 6 | 73 | 4 | 698 |
+| 30d | 2026-12-02 | 1 | 10 | 6 | 2 | 0 | 62 |
+| last60d | 2026-11-02 | 2 | 14 | 6 | 5 | 0 | 71 |
+| 90d | 2026-10-03 | 5 | 19 | 6 | 8 | 0 | 86 |
+| last180d | 2026-07-05 | 8 | 22 | 6 | 19 | 0 | 126 |
+| 360d | 2026-01-06 | 20 | 29 | 6 | 42 | 3 | 330 |
+| last720d | 2025-01-11 | 38 | 41 | 6 | 73 | 4 | 700 |
 
 ## Release assets
 
@@ -91,6 +91,15 @@ Total: **15,225** lines of code across **62** files in the top 5 languages.
 | [mcat_0.7.0_arm64.deb](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
 | [mcat_0.7.0_arm64.deb.sha256](https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat_0.7.0_arm64.deb.sha256) | 87 B | `other` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/mcat). **5** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.7.0` | ✅ latest |
+| Nix unstable | `0.6.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mcat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +109,4 @@ Install metadata for mcat lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:04:07Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:37:56Z._
